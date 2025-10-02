@@ -1,0 +1,83 @@
+/* Área del árbol */
+#contenido_arbol{
+  position: relative;
+  width: 100%;
+  height: 340px;             /* alto del cuadro (ajústalo a tu gusto) */
+  border: 1px solid #000000;
+  overflow: hidden;          /* nada se sale del cuadro */
+  box-sizing: border-box;
+}
+
+/* Título personalizado */
+#titulo {
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+}
+
+#lbl_expresion {
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+}
+
+/* Nodos un poco más pequeños */
+#contenido_arbol span.btn{
+  width: 26px;
+  height: 26px;
+  line-height: 26px;
+  font-size: 12px;
+  padding: 0;
+}
+
+/* (opcional) sombra suave a los nodos */
+#contenido_arbol .btn{
+  box-shadow: 0 2px 6px rgba(0,0,0,.15);
+}
+
+#svg_arbol {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+#contenido_arbol{
+  background-color: rgba(70, 116, 138, 0.741);
+  position: relative;   /* para posicionar hijos en absoluto */
+  height: 340px;        /* ajusta a tu gusto */
+  border: 1px solid #000000; /* opcional, marco */
+}
+
+/* svg detrás, sin capturar eventos */
+.nodo {
+    position: absolute;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #7c3081;
+    font-weight: 600;
+    z-index: 1;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.nodo.leaf {
+    background: #198754;
+}
+
+/* verde */
+.nodo.op {
+    background: #000000;
+}
+
+/* azul */
+body {
+    background-image: url('../img/');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
